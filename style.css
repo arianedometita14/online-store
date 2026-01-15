@@ -1,7 +1,50 @@
 
-* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; } /* NAVBAR */ .navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; background: #ffffff; border-bottom: 1px solid #eee; } .logo { font-size: 22px; font-weight: bold; color: #222; } .nav-links { list-style: none; display: flex; gap: 25px; } .nav-links a { text-decoration: none; color: #333; font-size: 15px; } .nav-links a:hover { color: #ff5722; } /* HERO */ .hero { height: 70vh; background: linear-gradient( rgba(0,0,0,0.35), rgba(0,0,0,0.35) ), url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat; display: flex; align-items: center; padding-left: 60px; color: white; position: relative; } .hero-content h1 { font-size: 52px; margin-bottom: 10px; } .hero-content p { font-size: 18px; margin-bottom: 25px; } .hero-btn { padding: 12px 22px; background: #ff5722; color: white; text-decoration: none; border-radius: 4px; font-weight: bold; } .hero-btn:hover { background: #e64a19; } .hero-content { position: relative; color: white; text-align: center; padding: 100px 20px; } /* PRODUCTS */ .products { display: flex; justify-content: center; gap: 30px; padding: 60px 40px; flex-wrap: wrap; background: #f7f7f7; } .product { background: white; width: 300px; padding: 18px; border: 1px solid #ddd; border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.08); text-align: center; display: flex; flex-direction: column; justify-content: space-between; align-items: center; box-sizing: border-box; } .product img { width: 100%; border-radius: 8px; } .product h2 { margin: 15px 0 5px; } .product p { font-size: 14px; color: #555; margin-bottom: auto; /* pushes the button down */ } .product a { display: inline-block; margin-top: 15px; padding: 10px 18px; background: #ff5722; color: white; text-decoration: none; border-radius: 5px; font-size: 14px; transition: background 0.3s ease; } .product a:hover { background: #e64a19; } .image-slider { position: relative; width: 100%; height: 300px; overflow: hidden; display: flex; justify-content: center; align-items: center; gap: 10px; /* optional spacing between images */ flex-wrap: wrap; /* allows wrapping if needed */ padding: 10px; text-align: center; scroll-snap-type: x mandatory; overflow-x: auto; } .image-slider img { /*display: none; */ max-width: 250px; /* adjust size as needed */ position: absolute; width: 100%; height: auto; object-fit: cover; opacity: 0; transition: opacity 1s ease-in-out; scroll-snap-align: center; margin: 0 auto; } .image-slider img.active { display: block; opacity: 1; } 
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: "Segoe UI", Arial, sans-serif; } 
+/* NAVBAR */ 
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; background: #ffffff; border-bottom: 1px solid #eee; } 
+.logo { font-size: 22px; font-weight: bold; color: #222; } 
+.nav-links { list-style: none; display: flex; gap: 25px; } 
+.nav-links a { text-decoration: none; color: #333; font-size: 15px; } 
+.nav-links a:hover { color: #ff5722; } 
+/* HERO */ 
+.hero { height: 70vh; background: linear-gradient( rgba(0,0,0,0.35), rgba(0,0,0,0.35) ), 
+    url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat; 
+    display: flex; align-items: center; padding-left: 60px; color: white; position: relative; } 
+.hero-content h1 { font-size: 52px; margin-bottom: 10px; } 
+.hero-content p { font-size: 18px; margin-bottom: 25px; } 
+.hero-btn { padding: 12px 22px; background: #ff5722; color: white; text-decoration: none; border-radius: 4px; font-weight: bold; } 
+.hero-btn:hover { background: #e64a19; } 
+.hero-content { position: relative; color: white; text-align: center; padding: 100px 20px; } 
+/* PRODUCTS */ 
+.products { display: flex; justify-content: center; gap: 30px; padding: 60px 40px; flex-wrap: wrap; background: #f7f7f7; } 
+.product { background: white; width: 300px; 
+    padding: 18px; border: 1px solid #ddd; 
+    border-radius: 10px; box-shadow: 0 8px 20px rgba(0,0,0,0.08); 
+    text-align: center; display: flex; flex-direction: column; 
+    justify-content: space-between; align-items: center; box-sizing: border-box; } 
+.product img { width: 100%; border-radius: 8px; } 
+.product h2 { margin: 15px 0 5px; } 
+.product p { font-size: 14px; color: #555; margin-bottom: auto; /* pushes the button down */ } 
+.product a { display: inline-block; margin-top: 15px; padding: 10px 18px; 
+    background: #ff5722; color: white; text-decoration: none; border-radius: 5px; 
+    font-size: 14px; transition: background 0.3s ease; } 
+.product a:hover { background: #e64a19; } 
+.image-slider { position: relative; width: 100%; height: 300px; overflow: hidden; 
+    display: flex; justify-content: center; align-items: center; gap: 10px; 
+    /* optional spacing between images */ flex-wrap: wrap; 
+    /* allows wrapping if needed */ padding: 10px; text-align: center; scroll-snap-type: x mandatory; overflow-x: auto; } 
+.image-slider img { /*display: none; */ max-width: 250px; /* adjust size as needed */ 
+    position: absolute; width: 100%; height: auto; object-fit: cover; opacity: 0; 
+    transition: opacity 1s ease-in-out; scroll-snap-align: center; margin: 0 auto; } 
+.image-slider img.active { display: block; opacity: 1; } 
 /* Automatic sliding using CSS animation */ 
 .image-slider img:nth-child(1) { animation: slide 9s infinite; } 
 .image-slider img:nth-child(2) { animation: slide 9s infinite 3s; } 
 .image-slider img:nth-child(3) { animation: slide 9s infinite 6s; } 
-@keyframes slide { 0%, 33% { opacity: 1; } 33.01%, 100% { opacity: 0; } } .cta-button { background-color: #ff6600; color: white; padding: 12px 24px; font-size: 18px; border: none; border-radius: 6px; text-decoration: none; display: inline-block; transition: background 0.3s ease; } .cta-button:hover { background-color: #e65c00; } /* FOOTER */ footer { background: #222; color: white; text-align: center; padding: 15px; font-size: 14px; }
+@keyframes slide { 0%, 33% { opacity: 1; } 33.01%, 100% { opacity: 0; } } 
+.cta-button { background-color: #ff6600; color: white; padding: 12px 24px; 
+    font-size: 18px; border: none; border-radius: 6px; text-decoration: none; 
+    display: inline-block; transition: background 0.3s ease; } 
+.cta-button:hover { background-color: #e65c00; } 
+/* FOOTER */ 
+footer { background: #222; color: white; text-align: center; padding: 15px; font-size: 14px; }
